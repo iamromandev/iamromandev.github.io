@@ -1,0 +1,53 @@
+{
+  "profile": {
+    "name": "Test Person",
+    "tagline": "Builds reliable things",
+    "about": "About text for the fixture person.",
+    "email": "test@example.com",
+    "github": "https://github.com/iamromandev",
+    "linkedin": "https://www.linkedin.com/in/iamromandev/"
+  },
+  "skills": [
+    { "group": "Languages", "items": ["Kotlin", "TypeScript", "Python"] },
+    { "group": "Tools", "items": ["Git", "Docker"] }
+  ],
+  "experience": [
+    {
+      "title": "Junior Engineer",
+      "company": "Old Corp",
+      "start": "2015-03",
+      "end": "2018-06",
+      "description": "Early career work."
+    },
+    {
+      "title": "Principal Staff Senior Distinguished Lead Software Engineering and Architecture Manager for Cross-Platform Mobile Platforms and Developer Experience",
+      "company": "Mid Inc",
+      "start": "2018-07",
+      "end": "2021-12",
+      "description": "Middle career work."
+    },
+    {
+      "title": "Senior Engineer",
+      "company": "Current LLC",
+      "start": "2021-01",
+      "end": null,
+      "description": "Current work."
+    }
+  ],
+  "projects": [
+    {
+      "name": "Project With Demo",
+      "description": "Has repo and demo.",
+      "links": [
+        { "label": "Repo", "url": "https://github.com/iamromandev/one" },
+        { "label": "Demo", "url": "https://example.com/demo" }
+      ]
+    },
+    {
+      "name": "Project Without Demo",
+      "description": "Only a repo link.",
+      "links": [{ "label": "Repo", "url": "https://github.com/iamromandev/two" }]
+    }
+  ],
+  "resume": "assets/resume.pdf"
+}
