@@ -1,1 +1,73 @@
-Hello World
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roman — Developer</title>
+  <meta name="description" content="Portfolio of Roman, a software developer.">
+  <link rel="canonical" href="https://iamromandev.github.io/">
+  <meta property="og:title" content="Roman — Developer">
+  <meta property="og:description" content="Portfolio of Roman, a software developer.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://iamromandev.github.io/">
+  <meta property="og:image" content="https://iamromandev.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Roman — Developer portfolio">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:site_name" content="Roman — Developer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Roman — Developer">
+  <meta name="twitter:image" content="https://iamromandev.github.io/assets/og.png">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111418" media="(prefers-color-scheme: dark)">
+  <script>
+    (function () {
+      var theme;
+      try { theme = localStorage.getItem('theme'); } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body>
+  <noscript>
+    <p class="noscript">This page needs JavaScript to display its content. Find me on
+      <a href="https://github.com/iamromandev">GitHub</a> or
+      <a href="https://www.linkedin.com/in/iamromandev/">LinkedIn</a>.</p>
+  </noscript>
+  <header class="site-header">
+    <nav aria-label="Primary">
+      <ul role="list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
+    </nav>
+  </header>
+  <main>
+    <div id="fallback" hidden>
+      <h1>Roman</h1>
+      <p>Find me on
+        <a href="https://github.com/iamromandev" target="_blank" rel="noopener">GitHub</a> or
+        <a href="https://www.linkedin.com/in/iamromandev/" target="_blank" rel="noopener">LinkedIn</a>.</p>
+    </div>
+    <section id="hero"></section>
+    <section id="about"></section>
+    <section id="skills"></section>
+    <section id="experience"></section>
+    <section id="projects"></section>
+    <section id="resume"></section>
+    <section id="contact"></section>
+  </main>
+</body>
+</html>

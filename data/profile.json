@@ -1,0 +1,28 @@
+{
+  "profile": {
+    "name": "Roman",
+    "tagline": "TODO: tagline",
+    "about": "TODO: about text",
+    "email": "",
+    "github": "https://github.com/iamromandev",
+    "linkedin": "https://www.linkedin.com/in/iamromandev/"
+  },
+  "skills": [{ "group": "TODO: group", "items": ["TODO: skill"] }],
+  "experience": [
+    {
+      "title": "TODO: title",
+      "company": "TODO: company",
+      "start": "2020-01",
+      "end": null,
+      "description": "TODO: description"
+    }
+  ],
+  "projects": [
+    {
+      "name": "TODO: project",
+      "description": "TODO: description",
+      "links": [{ "label": "Repo", "url": "https://github.com/iamromandev" }]
+    }
+  ],
+  "resume": "assets/resume.pdf"
+}
