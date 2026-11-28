@@ -2,3 +2,6 @@ node_modules/
 test-results/
 playwright-report/
 .idea/
+
+# LinkedIn export (contains phone number) — never publish
+assets/Profile.pdf

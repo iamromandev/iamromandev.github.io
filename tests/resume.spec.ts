@@ -12,9 +12,16 @@ test.describe('resume', () => {
     await expect(a).toHaveAttribute('download', '');
   });
 
-  // Bug: PDF missing.
-  test('resume file exists', async ({ request }) => {
-    expect((await request.get('/assets/resume.pdf')).status()).toBe(200);
+  // Bug: the real profile links a resume PDF that isn't in the repo (or shows an empty section).
+  test('real profile resume, if set, exists; otherwise the section is hidden', async ({ page, request }) => {
+    const real = await (await request.get('/data/profile.json')).json();
+    if (real.resume) {
+      expect((await request.get(`/${real.resume}`)).status()).toBe(200);
+    } else {
+      await page.goto('/');
+      await expect(page.locator('#hero h1')).toBeVisible();
+      await expect(page.locator('#resume')).toBeHidden();
+    }
   });
 
   // Bug: absolute/other-scheme/traversal paths rendered as links.

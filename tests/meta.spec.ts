@@ -9,7 +9,7 @@ test.describe('metadata', () => {
     const meta = (attr: string, name: string) =>
       new RegExp(`<meta[^>]*${attr}="${name}"[^>]*>`).exec(html)?.[0] ?? '';
     const content = (tag: string) => /content="([^"]*)"/.exec(tag)?.[1];
-    expect(html).toContain('<title>Roman — Developer</title>');
+    expect(html).toContain('<title>Hawladar Roman — AI &amp; Backend Engineer</title>');
     expect(content(meta('name', 'description'))).toBeTruthy();
     expect(html).toMatch(new RegExp(`<link[^>]*rel="canonical"[^>]*href="${SITE}"`));
     expect(content(meta('property', 'og:title'))).toBeTruthy();

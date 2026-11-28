@@ -1,28 +1,123 @@
 {
   "profile": {
-    "name": "Roman",
-    "tagline": "TODO: tagline",
-    "about": "TODO: about text",
-    "email": "",
+    "name": "Hawladar Roman",
+    "tagline": "AI & Backend Engineer · Python · Java · Kotlin · FastAPI · LangChain · PydanticAI",
+    "about": "I am a Senior Software Engineer who builds backend platforms and applied AI for products people rely on every day. I care about clear architecture, careful data modeling, and services that stay understandable as they grow — recently around documents, meetings, intelligent retrieval, and secure access. Most of my career has been in hospitality and reservations, where I shipped integrations, booking flows, and payment-related systems with an eye on reliability and maintainability. Earlier chapters include mobile engineering and distributed communication work. Based in Dhaka, Bangladesh.",
+    "email": "iamromandev@gmail.com",
     "github": "https://github.com/iamromandev",
     "linkedin": "https://www.linkedin.com/in/iamromandev/"
   },
-  "skills": [{ "group": "TODO: group", "items": ["TODO: skill"] }],
+  "skills": [
+    { "group": "Languages", "items": ["Python", "Java", "Kotlin", "TypeScript"] },
+    { "group": "AI", "items": ["LangChain", "LangGraph", "PydanticAI", "FastMCP / MCP", "RAG", "Azure OpenAI", "Weaviate"] },
+    { "group": "Backend", "items": ["FastAPI", "SQLAlchemy", "Alembic", "Tortoise ORM", "gRPC", "Taskiq", "JWT / OAuth 2.0 / OIDC"] },
+    { "group": "Data & Infrastructure", "items": ["PostgreSQL", "Redis", "Docker", "AWS S3", "Azure Pipelines", "Sentry"] },
+    { "group": "Mobile", "items": ["Android", "React Native", "Tizen"] }
+  ],
   "experience": [
     {
-      "title": "TODO: title",
-      "company": "TODO: company",
-      "start": "2020-01",
-      "end": null,
-      "description": "TODO: description"
+      "title": "AI & Backend Engineer",
+      "company": "SoftLabNY",
+      "start": "2026-02",
+      "end": "2026-06",
+      "description": "Nexus-RE, a real-estate market-intelligence platform: async FastAPI on a PostgreSQL data warehouse, JWT auth with RBAC and per-vendor quotas, Taskiq + Redis ingestion pipelines, OAuth 2.0 / OIDC with RESO OData APIs, distributed rate limiting, and a production MCP server on FastMCP for AI assistants."
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "SoftLabNY",
+      "start": "2025-04",
+      "end": "2026-01",
+      "description": "ErgoMed, an AI document-intelligence platform: ingestion, OCR and vector indexing in Weaviate, a LangChain/LangGraph RAG pipeline on Azure OpenAI with streaming answers, multi-document comparison, and Microsoft Teams meeting summaries. Also built the Hasanah Olympiad backend for registration, exams and automated scoring."
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "SoftLabNY · Safara",
+      "start": "2025-01",
+      "end": "2025-03",
+      "description": "Python backend API for hotel property management and booking: rooms, rates, availability, packages and reservations, integrating Oracle, Mews, Sabre, StayNTouch, Cloudbeds and Windsurfer."
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "SoftLabNY · Skipper Hospitality",
+      "start": "2022-05",
+      "end": "2024-12",
+      "description": "Booking-engine endpoints for hotels, a gRPC concierge service over third-party CRS and PMS systems, and a gRPC payment service."
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "SoftLabNY · Butler Hospitality",
+      "start": "2021-01",
+      "end": "2022-04",
+      "description": "Order-management and menu services, an order-printing service, data-warehouse work for revenue and sales consolidation, and Sage Intacct reporting."
+    },
+    {
+      "title": "Project Manager",
+      "company": "BJIT",
+      "start": "2020-10",
+      "end": "2021-03",
+      "description": "Led a map editor with mixed shortest-path routing for Huis Ten Bosch park and the QoFFEE ordering app for Android and iOS."
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "BJIT",
+      "start": "2018-04",
+      "end": "2020-10",
+      "description": "SourceNext & Deep Learning Lab: Pocketalk 2 voice translator features on Android, and chat features for JaJa TV on Android and React Native."
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "Hova Blockchain Foundation",
+      "start": "2017-10",
+      "end": "2018-03",
+      "description": "Team lead for Live Crypto Alert and related apps, working with an international team."
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "W3 Engineers Ltd",
+      "start": "2015-01",
+      "end": "2017-10",
+      "description": "Offline mesh networking SDK (WideMesh), an online/offline communication engine, the YO! share-and-transfer app, and an Ethereum news-publishing DApp."
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Samsung R&D Institute Bangladesh",
+      "start": "2012-10",
+      "end": "2014-12",
+      "description": "Android and Tizen apps, benchmark tools (Android BM, Gear BM), Tizen API test tooling, and nearby-device sharing."
+    },
+    {
+      "title": "Web Developer",
+      "company": "Khulna University",
+      "start": "2011-04",
+      "end": "2012-10",
+      "description": "Developed and upgraded the university website and its online admission site."
     }
   ],
   "projects": [
     {
-      "name": "TODO: project",
-      "description": "TODO: description",
-      "links": [{ "label": "Repo", "url": "https://github.com/iamromandev" }]
+      "name": "Nexus-RE MCP Server",
+      "description": "Production Model Context Protocol server on FastMCP (stdio, HTTP, SSE) that lets AI assistants search and browse real-estate listings and market data in natural language.",
+      "links": []
+    },
+    {
+      "name": "ErgoMed Document Intelligence",
+      "description": "RAG platform over private knowledge bases: OCR, chunking and Weaviate indexing, LangGraph agents on Azure OpenAI, and AI meeting summaries from Microsoft Teams.",
+      "links": []
+    },
+    {
+      "name": "Hasanah Olympiad Platform",
+      "description": "Layered FastAPI backend for an online academic olympiad: registration, exam delivery, automated scoring and anti-cheat handling.",
+      "links": []
+    },
+    {
+      "name": "Pocketalk 2",
+      "description": "Android feature and UI development for a handheld voice-translation device.",
+      "links": [{ "label": "Website", "url": "https://www.pocketalk.com/" }]
+    },
+    {
+      "name": "WideMesh",
+      "description": "Offline mesh SDK for Android that transfers media between nearby devices without internet.",
+      "links": []
     }
-  ],
-  "resume": "assets/resume.pdf"
+  ]
 }
